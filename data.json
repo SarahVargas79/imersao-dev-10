@@ -1,0 +1,726 @@
+[
+    {
+        "nome": "Quarto de Despejo",
+        "data_publicacao": "1960",
+        "descricao": "Diário de Carolina Maria de Jesus, que expõe com força brutal a fome, a pobreza e o racismo que estruturam a vida nas favelas brasileiras. Uma das obras mais importantes da literatura negra no mundo.",
+        "link": "https://www.google.com/search?q=Quarto+de+Despejo+Carolina+Maria+de+Jesus",
+        "tags": [
+            "realismo social",
+            "autobiografia",
+            "brasil",
+            "pobreza",
+            "memória",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Um Defeito de Cor",
+        "data_publicacao": "2006",
+        "descricao": "Romance monumental de Ana Maria Gonçalves que narra a vida de Kehinde, uma mulher africana escravizada no Brasil. Retrata o horror, a resistência e a reconstrução identitária.",
+        "link": "https://www.google.com/search?q=Um+Defeito+de+Cor+Ana+Maria+Gonçalves",
+        "tags": [
+            "romance histórico",
+            "escravidão",
+            "identidade",
+            "brasil",
+            "épico",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Olhos d’Água",
+        "data_publicacao": "2014",
+        "descricao": "Coletânea de contos de Conceição Evaristo que abordam afetos, memórias e violências vividas por mulheres negras.",
+        "link": "https://www.google.com/search?q=Olhos+d%27Água+Conceição+Evaristo",
+        "tags": [
+            "contos",
+            "memória",
+            "família",
+            "brasil",
+            "realismo",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Ponciá Vicêncio",
+        "data_publicacao": "2003",
+        "descricao": "Romance de Conceição Evaristo que explora traumas, memórias e a busca por identidade.",
+        "link": "https://www.google.com/search?q=Ponciá+Vicêncio+Conceição+Evaristo",
+        "tags": [
+            "romance",
+            "memória",
+            "psicológico",
+            "drama",
+            "brasil",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Soul – Cabeça de Nêgo",
+        "data_publicacao": "2000",
+        "descricao": "Quadrinho de André Diniz que mostra a vida de um jovem diante do preconceito, da exclusão e da violência urbana.",
+        "link": "https://www.google.com/search?q=Soul+Cabeça+de+Nêgo+André+Diniz",
+        "tags": [
+            "quadrinhos",
+            "juventude",
+            "drama social",
+            "urbano",
+            "brasil",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Torto Arado",
+        "data_publicacao": "2019",
+        "descricao": "Romance premiado de Itamar Vieira Junior sobre espiritualidade, vida rural e disputas por terra.",
+        "link": "https://www.google.com/search?q=Torto+Arado+Itamar+Vieira+Junior",
+        "tags": [
+            "romance",
+            "rural",
+            "tradição",
+            "espiritualidade",
+            "brasil",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "O Alquimista Preciso",
+        "data_publicacao": "2017",
+        "descricao": "Obra de Nei Lopes que mistura história, ficção e mitologia afro-brasileira.",
+        "link": "https://www.google.com/search?q=O+Alquimista+Preciso+Nei+Lopes",
+        "tags": [
+            "mitologia",
+            "ficção",
+            "tradições",
+            "brasil",
+            "cultura",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "O Movimento Negro Educador",
+        "data_publicacao": "2012",
+        "descricao": "Discussão sobre como movimentos sociais influenciam políticas educacionais no Brasil.",
+        "link": "https://www.google.com/search?q=O+Movimento+Negro+Educador+Valter+Silvério",
+        "tags": [
+            "educação",
+            "política pública",
+            "história",
+            "sociedade",
+            "brasil",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Oliveira Silveira – Obra Reunida",
+        "data_publicacao": "2012",
+        "descricao": "Reúne poemas do autor Oliveira Silveira.",
+        "link": "https://www.google.com/search?q=Oliveira+Silveira+Obra+Reunida",
+        "tags": [
+            "poesia",
+            "brasil",
+            "memória",
+            "antologia",
+            "literatura",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Heroínas Negras Brasileiras",
+        "data_publicacao": "2017",
+        "descricao": "Histórias de grandes mulheres brasileiras que marcaram épocas.",
+        "link": "https://www.google.com/search?q=Heroínas+Negras+Brasileiras",
+        "tags": [
+            "história",
+            "biografias",
+            "mulheres",
+            "brasil",
+            "memória",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Memórias da Plantação",
+        "data_publicacao": "2014",
+        "descricao": "Reflexões sobre trauma, narrativa e herança cultural.",
+        "link": "https://www.google.com/search?q=Memórias+da+Plantação+Grada+Kilomba",
+        "tags": [
+            "ensaios",
+            "memória",
+            "psicologia",
+            "sociedade",
+            "narrativas",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Lugar de Fala",
+        "data_publicacao": "2017",
+        "descricao": "Discussão sobre expressão, silenciamento e participação social.",
+        "link": "https://www.google.com/search?q=Lugar+de+Fala+Djamila+Ribeiro",
+        "tags": [
+            "sociedade",
+            "comunicação",
+            "reflexão",
+            "debate público",
+            "identidade",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "O Avesso da Pele",
+        "data_publicacao": "2020",
+        "descricao": "Romance sobre família, violência urbana e amadurecimento.",
+        "link": "https://www.google.com/search?q=O+Avesso+da+Pele+Jeferson+Tenório",
+        "tags": [
+            "romance",
+            "família",
+            "drama urbano",
+            "brasil",
+            "cotidiano",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Um Corpo Negro",
+        "data_publicacao": "2018",
+        "descricao": "Poesias de Lubi Prates sobre corpo, identidade e sensibilidade.",
+        "link": "https://www.google.com/search?q=Um+Corpo+Negro+Lubi+Prates",
+        "tags": [
+            "poesia",
+            "sensibilidade",
+            "corpo",
+            "identidade",
+            "literatura",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Racismo Estrutural",
+        "data_publicacao": "2019",
+        "descricao": "Análise de como desigualdades se constroem ao longo da história.",
+        "link": "https://www.google.com/search?q=Racismo+Estrutural+Silvio+Almeida",
+        "tags": [
+            "ensaios",
+            "história",
+            "sociedade",
+            "política",
+            "reflexão",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "A Terra dos Mil Povos",
+        "data_publicacao": "1998",
+        "descricao": "História do Brasil sob o olhar indígena.",
+        "link": "https://www.google.com/search?q=A+Terra+dos+Mil+Povos+Kaká+Werá",
+        "tags": [
+            "indígenas",
+            "história",
+            "tradição",
+            "cultura",
+            "brasil",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Povos Indígenas no Brasil 2017–2022",
+        "data_publicacao": "2022",
+        "descricao": "Panorama contemporâneo da situação dos povos indígenas.",
+        "link": "https://www.google.com/search?q=Povos+Indígenas+no+Brasil+2017+2022+ISA",
+        "tags": [
+            "indígenas",
+            "documentação",
+            "contemporâneo",
+            "cultura",
+            "território",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Povo Verdadeiro",
+        "data_publicacao": "2006",
+        "descricao": "Retrato cultural e espiritual de povos brasileiros.",
+        "link": "https://www.google.com/search?q=Povo+Verdadeiro+Angela+Pappiani",
+        "tags": [
+            "cultura",
+            "indígenas",
+            "tradições",
+            "rituais",
+            "história",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "A Queda do Céu",
+        "data_publicacao": "2010",
+        "descricao": "Um dos mais importantes relatos indígenas contemporâneos.",
+        "link": "https://www.google.com.search?q=A+Queda+do+Céu+Davi+Kopenawa",
+        "tags": [
+            "indígenas",
+            "memórias",
+            "cosmovisão",
+            "floresta",
+            "relato",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "O Amanhã Não Está à Venda",
+        "data_publicacao": "2020",
+        "descricao": "Reflexões poéticas de Ailton Krenak sobre humanidade e natureza.",
+        "link": "https://www.google.com/search?q=O+Amanhã+Não+Está+à+Venda+Ailton+Krenak",
+        "tags": [
+            "natureza",
+            "reflexão",
+            "humanidade",
+            "filosofia",
+            "indígenas",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Ideias para Adiar o Fim do Mundo",
+        "data_publicacao": "2019",
+        "descricao": "Ailton Krenak discute modos de vida e equilíbrio com a natureza.",
+        "link": "https://www.google.com/search?q=Ideias+para+Adiar+o+Fim+do+Mundo+Ailton+Krenak",
+        "tags": [
+            "filosofia",
+            "reflexão",
+            "natureza",
+            "indígenas",
+            "sociedade",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Tupinambá: Os Guerreiros Proibidos",
+        "data_publicacao": "2002",
+        "descricao": "Livro sobre mitos, rituais e história do povo Tupinambá.",
+        "link": "https://www.google.com/search?q=Tupinambá+Os+Guerreiros+Proibidos",
+        "tags": [
+            "tradição",
+            "indígenas",
+            "história",
+            "cultura",
+            "rituais",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Antes o Mundo Não Existia",
+        "data_publicacao": "1995",
+        "descricao": "Relatos míticos do povo Tikuna sobre a criação do mundo.",
+        "link": "https://www.google.com/search?q=Antes+o+Mundo+Não+Existia+Tikuna",
+        "tags": [
+            "mitologia",
+            "indígenas",
+            "tradições",
+            "origem",
+            "cultura",
+            "Indígenas"
+        ]
+    },
+    {
+        "nome": "Além do Carnaval",
+        "data_publicacao": "2000",
+        "descricao": "Análise histórica sobre a comunidade LGBT no Brasil.",
+        "link": "https://www.google.com/search?q=Além+do+Carnaval+James+N.+Green",
+        "tags": [
+            "história",
+            "brasil",
+            "cotidiano",
+            "sociedade",
+            "documentação",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "Movimento LGBTI+ no Brasil",
+        "data_publicacao": "2018",
+        "descricao": "Estudo sobre organização social e políticas relacionadas.",
+        "link": "https://www.google.com/search?q=Movimento+LGBTI+no+Brasil+Renan+Quinalha",
+        "tags": [
+            "política pública",
+            "história",
+            "sociedade",
+            "documentação",
+            "brasil",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "(In)visibilidade Vigilante",
+        "data_publicacao": "2020",
+        "descricao": "Análise de representações sociais no contexto da maior parada LGBT do mundo.",
+        "link": "https://www.google.com/search?q=Invisibilidade+Vigilante+Steven+Butterman",
+        "tags": [
+            "mídia",
+            "representação",
+            "sociedade",
+            "documentação",
+            "brasil",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "Viagem Solitária",
+        "data_publicacao": "2011",
+        "descricao": "Memórias de João W. Nery sobre identidade e trajetória pessoal.",
+        "link": "https://www.google.com/search?q=Viagem+Solitária+João+W.+Nery",
+        "tags": [
+            "autobiografia",
+            "memória",
+            "identidade",
+            "brasil",
+            "vida real",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "A Princesa e a Costureira",
+        "data_publicacao": "2014",
+        "descricao": "Conto infantil sobre afeto e descoberta.",
+        "link": "https://www.google.com/search?q=A+Princesa+e+a+Costureira+Janaína+Leslão",
+        "tags": [
+            "infantil",
+            "conto",
+            "fantasia",
+            "brasil",
+            "amizade",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "Transresistência",
+        "data_publicacao": "2021",
+        "descricao": "Relato de vivências pessoais com foco em desafios sociais.",
+        "link": "https://www.google.com/search?q=Transresistência+Amara+Moira",
+        "tags": [
+            "memória",
+            "cotidiano",
+            "sociedade",
+            "brasil",
+            "relato pessoal",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "As Fantasias Eletivas",
+        "data_publicacao": "2014",
+        "descricao": "Romance que explora vida emocional, relações e introspecção.",
+        "link": "https://www.google.com/search?q=As+Fantasias+Eletivas+Carlos+Henrique+Schroeder",
+        "tags": [
+            "romance",
+            "psicológico",
+            "dramático",
+            "cotidiano",
+            "introspecção"
+        ]
+    },
+    {
+        "nome": "1984",
+        "descricao": "Um romance distópico que critica o totalitarismo, a vigilância estatal e a manipulação da verdade pela propaganda.",
+        "data_publicacao": "1949",
+        "link": "https://pt.wikipedia.org/wiki/1984_(livro)",
+        "tags": [
+            "distopia",
+            "ficcao_cientifica",
+            "totalitarismo",
+            "politica",
+            "classico"
+        ]
+    },
+    {
+        "nome": "A Desumanidade",
+        "descricao": "Uma obra contemporânea que explora a juventude, o isolamento e as complexas relações familiares em São Paulo.",
+        "data_publicacao": "2020",
+        "link": "https://www.companhiadasletras.com.br/livro/9786559210085/a-desumanidade",
+        "tags": [
+            "literatura_brasileira",
+            "contemporaneo",
+            "relacoes_familiares",
+            "alienacao"
+        ]
+    },
+    {
+        "nome": "Cem Anos de Solidão",
+        "descricao": "A saga da família Buendía na cidade fictícia de Macondo, um marco do realismo mágico latino-americano.",
+        "data_publicacao": "1967",
+        "link": "https://pt.wikipedia.org/wiki/Cem_Anos_de_Solid%C3%A3o",
+        "tags": [
+            "realismo_magico",
+            "literatura_latino_americana",
+            "saga",
+            "classico"
+        ]
+    },
+    {
+        "nome": "O Conto da Aia",
+        "descricao": "Distopia feminista que retrata a República de Gilead, onde mulheres férteis são forçadas à servidão reprodutiva.",
+        "data_publicacao": "1985",
+        "link": "https://pt.wikipedia.org/wiki/O_Conto_da_Aia",
+        "tags": [
+            "feminismo",
+            "distopia",
+            "controle_social",
+            "ficcao_cientifica"
+        ]
+    },
+    {
+        "nome": "Circe",
+        "descricao": "Uma releitura moderna da mitologia grega, focada na vida e no poder da feiticeira Circe, filha de Hélio.",
+        "data_publicacao": "2018",
+        "link": "https://www.intrinseca.com.br/livro/circe-412/",
+        "tags": [
+            "mitologia_grega",
+            "feminino",
+            "recontagem",
+            "fantasia"
+        ]
+    },
+    {
+        "nome": "Raízes do Brasil",
+        "descricao": "Ensaio clássico sobre a formação da sociedade brasileira, cunhando o conceito do 'homem cordial'.",
+        "data_publicacao": "1936",
+        "link": "https://pt.wikipedia.org/wiki/Ra%C3%ADzes_do_Brasil",
+        "tags": [
+            "ensaio",
+            "historia_brasileira",
+            "sociologia",
+            "formacao_social"
+        ]
+    },
+    {
+        "nome": "Capitalismo Paranóico",
+        "descricao": "Crítica filosófica contemporânea do pensador sul-coreano Byung-Chul Han sobre a sociedade do desempenho e a ansiedade moderna.",
+        "data_publicacao": "2022",
+        "link": "https://editoravozes.com.br/produtos/capitalismo-paranoico/",
+        "tags": [
+            "filosofia",
+            "critica_social",
+            "contemporaneo",
+            "globalizacao"
+        ]
+    },
+    {
+        "nome": "Duna",
+        "descricao": "Obra seminal de ficção científica que mistura política, religião e ecologia no planeta desértico Arrakis.",
+        "data_publicacao": "1965",
+        "link": "https://pt.wikipedia.org/wiki/Dune_(livro)",
+        "tags": [
+            "ficcao_cientifica",
+            "ecologia",
+            "politica_intergalatica",
+            "classico"
+        ]
+    },
+    {
+        "nome": "Cidade de Deus",
+        "descricao": "Retrato cru e complexo da violência e da vida nas favelas do Rio de Janeiro, narrado por Paulo Lins.",
+        "data_publicacao": "1997",
+        "link": "https://pt.wikipedia.org/wiki/Cidade_de_Deus_(livro)",
+        "tags": [
+            "literatura_brasileira",
+            "violencia_urbana",
+            "favela",
+            "realidade_social",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Outros Jeitos de Usar a Boca",
+        "descricao": "Coletânea de poemas que abordam temas de trauma, cura, feminilidade e migração, da poeta indo-canadense Rupi Kaur.",
+        "data_publicacao": "2014",
+        "link": "https://pt.wikipedia.org/wiki/Outros_jeitos_de_usar_a_boca",
+        "tags": [
+            "poesia",
+            "feminino",
+            "cura",
+            "contemporaneo"
+        ]
+    },
+    {
+        "nome": "O Estrangeiro",
+        "descricao": "Clássico existencialista que narra a vida de Meursault e suas reflexões sobre o absurdo da condição humana.",
+        "data_publicacao": "1942",
+        "link": "https://pt.wikipedia.org/wiki/O_Estrangeiro_(livro)",
+        "tags": [
+            "existencialismo",
+            "filosofia",
+            "absurdo",
+            "classico_moderno"
+        ]
+    },
+    {
+        "nome": "Coisas Caem",
+        "descricao": "Romance seminal da literatura africana que explora o impacto da colonização britânica na cultura Ibo, na Nigéria.",
+        "data_publicacao": "1958",
+        "link": "https://pt.wikipedia.org/wiki/Things_Fall_Apart",
+        "tags": [
+            "literatura_africana",
+            "pos_colonialismo",
+            "cultura_ibo",
+            "tradicao",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "Casa-Grande & Senzala",
+        "descricao": "Estudo sociológico fundamental sobre a formação da sociedade patriarcal e escravocrata no Brasil.",
+        "data_publicacao": "1933",
+        "link": "https://pt.wikipedia.org/wiki/Casa-Grande_%26_Senzala",
+        "tags": [
+            "sociologia",
+            "historia_brasileira",
+            "escravidao",
+            "cultura_brasileira",
+            "Negros"
+        ]
+    },
+    {
+        "nome": "O Sol na Cabeça",
+        "descricao": "Coletânea de contos que retratam o cotidiano e as tensões sociais na periferia e favelas do Rio de Janeiro.",
+        "data_publicacao": "2018",
+        "link": "https://www.companhiadasletras.com.br/livro/9788535930939/o-sol-na-cabeca",
+        "tags": [
+            "literatura_brasileira",
+            "contos",
+            "periferia",
+            "juventude"
+        ]
+    },
+    {
+        "nome": "Sociedade do Espetáculo",
+        "descricao": "Crítica radical de Guy Debord sobre a moderna sociedade capitalista, onde a vida social é dominada por imagens e representações.",
+        "data_publicacao": "1967",
+        "link": "https://pt.wikipedia.org/wiki/A_Sociedade_do_Espet%C3%A1culo",
+        "tags": [
+            "filosofia",
+            "teoria_critica",
+            "capitalismo",
+            "midia"
+        ]
+    },
+    {
+        "nome": "Heartstopper",
+        "descricao": "Série de histórias em quadrinhos que acompanha o romance entre dois adolescentes, Nick e Charlie, abordando a descoberta da sexualidade e o amor jovem.",
+        "data_publicacao": "2019",
+        "link": "https://pt.wikipedia.org/wiki/Heartstopper",
+        "tags": [
+            "lgbt",
+            "quadrinhos",
+            "romance_juvenil",
+            "amor_jovem",
+            "LGBT"
+        ]
+    },
+    {
+        "nome": "Vestido de Noiva",
+        "descricao": "Peça teatral modernista brasileira que explora o subconsciente feminino e a loucura através de três planos de realidade.",
+        "data_publicacao": "1943",
+        "link": "https://pt.wikipedia.org/wiki/Vestido_de_Noiva_(pe%C3%A7a)",
+        "tags": [
+            "teatro_brasileiro",
+            "modernismo",
+            "psicologia",
+            "feminino"
+        ]
+    },
+    {
+        "nome": "O Ano do Pensamento Mágico",
+        "descricao": "Memória comovente de Joan Didion sobre o luto e a tentativa de processar a morte súbita de seu marido.",
+        "data_publicacao": "2005",
+        "link": "https://pt.wikipedia.org/wiki/O_Ano_do_Pensamento_M%C3%A1gico",
+        "tags": [
+            "memoir",
+            "luto",
+            "literatura_americana",
+            "psicologia"
+        ]
+    },
+    {
+        "nome": "A Ladra de Livros",
+        "descricao": "Narrado pela Morte, este romance se passa na Alemanha nazista e acompanha uma garota que rouba livros e compartilha histórias em tempos de guerra.",
+        "data_publicacao": "2005",
+        "link": "https://pt.wikipedia.org/wiki/A_Ladra_de_Livros",
+        "tags": [
+            "ficcao_historica",
+            "segunda_guerra_mundial",
+            "alemanha_nazista",
+            "resistencia"
+        ]
+    },
+    {
+        "nome": "O Clube dos Anjos",
+        "descricao": "Novela de Luis Fernando Verissimo sobre um grupo de amigos que formam um clube gastronômico onde a comida é o motor da vida e, ironicamente, da morte.",
+        "data_publicacao": "1998",
+        "link": "https://pt.wikipedia.org/wiki/O_Clube_dos_Anjos",
+        "tags": [
+            "literatura_brasileira",
+            "novela",
+            "humor",
+            "cotidiano"
+        ]
+    },
+    {
+        "nome": "O Ministério para o Futuro",
+        "descricao": "Ficção climática que explora, de forma realista e política, como a humanidade lidaria com a crise climática ao longo das décadas futuras.",
+        "data_publicacao": "2020",
+        "link": "https://en.wikipedia.org/wiki/The_Ministry_for_the_Future",
+        "tags": [
+            "clima",
+            "ficcao_cientifica",
+            "politica_global",
+            "futuro"
+        ]
+    },
+    {
+        "nome": "Alguma Poesia",
+        "descricao": "O livro de estreia de Carlos Drummond de Andrade, marcando a segunda fase do Modernismo brasileiro com sua poesia coloquial e irônica.",
+        "data_publicacao": "1930",
+        "link": "https://pt.wikipedia.org/wiki/Alguma_poesia",
+        "tags": [
+            "poesia_brasileira",
+            "modernismo",
+            "drummond",
+            "classico"
+        ]
+    },
+    {
+        "nome": "O Capital no Século XXI",
+        "descricao": "Análise econômica detalhada sobre a dinâmica da riqueza e da desigualdade, focando na concentração de capital desde o século XVIII.",
+        "data_publicacao": "2013",
+        "link": "https://pt.wikipedia.org/wiki/O_Capital_no_S%C3%A9culo_XXI",
+        "tags": [
+            "economia",
+            "desigualdade_social",
+            "capitalismo",
+            "nao_ficcao"
+        ]
+    },
+    {
+        "nome": "Bom Dia, Verônica",
+        "descricao": "Thriller policial brasileiro sobre uma escrivã de polícia que decide agir por conta própria para desvendar casos de violência contra a mulher.",
+        "data_publicacao": "2016",
+        "link": "https://pt.wikipedia.org/wiki/Bom_Dia,_Ver%C3%B4nica",
+        "tags": [
+            "thriller",
+            "literatura_brasileira",
+            "violencia_de_genero",
+            "policial"
+        ]
+    },
+    {
+        "nome": "Orgulho e Preconceito",
+        "descricao": "Clássico da literatura inglesa que acompanha a história de Elizabeth Bennet e sua relação complexa com o Sr. Darcy, explorando a sociedade e as convenções do século XIX.",
+        "data_publicacao": "1813",
+        "link": "https://pt.wikipedia.org/wiki/Orgulho_e_Preconceito",
+        "tags": [
+            "classico",
+            "romance_historico",
+            "feminino",
+            "costumes"
+        ]
+    }
+]

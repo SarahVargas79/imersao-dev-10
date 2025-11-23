@@ -1,0 +1,103 @@
+/* Telas de Laptops e Desktops Menores (até 1024px) */
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  main {
+    max-width: 90%;
+    padding-bottom: 9rem;
+  }
+}
+
+/* Tablets em modo retrato (até 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+    padding: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  header h1 {
+    white-space: normal; // Permite que o texto quebre em várias linhas
+    word-break: break-word; // Permite a quebra de palavras longas
+    max-width: 90%;
+    margin: 0 auto 1rem auto; // Centraliza o título e adiciona margem inferior
+    content-align: center;
+    text-align: center;
+  }
+
+  div input {
+    width: 90vw; /* Largura baseada na largura da viewport */
+    font-size: 1.2rem;
+    width: 100%;
+    max-width: 500px;
+    margin-right: 0;
+  }
+
+  main {
+    padding: 0 1rem; /* Adiciona espaçamento lateral */
+    padding-top: 4rem;
+    padding-bottom: 9rem;
+  }
+
+  article:hover {
+    transform: none; /* Remove o efeito de escala ao passar o mouse */
+    transform: none; /* Remove o efeito de hover para dispositivos de toque */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-left-color: transparent;
+  }
+}
+
+/* Smartphones (até 480px) */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1rem;
+    max-width: 70%;
+    word-wrap: break-word;
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  div input,
+  div input::placeholder {
+    font-size: 1rem;
+  }
+
+  main {
+    padding: 0 1rem;
+    padding-top: 2rem;
+  }
+
+  article h2 {
+    font-size: 1.3rem; /* Reduz o tamanho da fonte */
+  }
+
+  div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem; /* Espaçamento entre os itens */
+  }
+
+  .footer {
+    /* Estilos para o rodapé em telas muito pequenas */
+    display: none;
+  }
+
+  article {
+    padding: 1rem;
+  }
+
+  article h2 {
+    font-size: 1.4rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
